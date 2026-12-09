@@ -1,0 +1,21 @@
+Package: savepexa
+Title: SAVE Score for Survival after VA-ECMO - ModelsCloud Service
+Version: 0.1.0
+Authors@R: c(
+    person("Ramin", "Rezaeianzadeh", email = "raminrzn@student.ubc.ca",
+           role = c("aut", "cre")))
+Description: The SAVE (survival after veno-arterial ECMO) score (Schmidt et
+    al., European Heart Journal 2015 <doi:10.1093/eurheartj/ehv194>) for adults
+    receiving veno-arterial ECMO for refractory cardiogenic shock: an integer
+    score from -35 to 17, its risk class, and the hospital survival observed in
+    that class in the 2015 derivation cohort. The survival figures are observed
+    class rates, not individual probabilities.
+License: GPL-3
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Depends: R (>= 4.0.0)
+Imports: jsonlite, utils
+Suggests: testthat (>= 3.0.0)
+Config/testthat/edition: 3
+URL: https://github.com/raminrzn/savepexa
